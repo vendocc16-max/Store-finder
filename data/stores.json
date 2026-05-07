@@ -1,0 +1,146 @@
+[
+  {
+    "id": "stockholm-gotgatan",
+    "name": "Tele2 Götgatan",
+    "slug": "stockholm-gotgatan",
+    "address": {
+      "street": "Götgatan 36",
+      "postalCode": "118 26",
+      "city": "Stockholm"
+    },
+    "lat": 59.314,
+    "lng": 18.0728,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/stockholm-gotgatan"
+  },
+  {
+    "id": "taby-centrum",
+    "name": "Tele2 Täby Centrum",
+    "slug": "taby-centrum",
+    "address": {
+      "street": "Stora Marknadsvägen 15",
+      "postalCode": "183 34",
+      "city": "Täby"
+    },
+    "lat": 59.4435,
+    "lng": 18.0728,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/taby-centrum"
+  },
+  {
+    "id": "goteborg-nordstan",
+    "name": "Tele2 Göteborg Nordstan",
+    "slug": "goteborg-nordstan",
+    "address": {
+      "street": "Nordstadstorget 6",
+      "postalCode": "411 05",
+      "city": "Göteborg"
+    },
+    "lat": 57.7095,
+    "lng": 11.9686,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/goteborg-nordstan"
+  },
+  {
+    "id": "solna-mall-of-scandinavia",
+    "name": "Tele2 Mall of Scandinavia",
+    "slug": "solna-mall-of-scandinavia",
+    "address": {
+      "street": "Stjärntorget 2",
+      "postalCode": "169 79",
+      "city": "Solna"
+    },
+    "lat": 59.3705,
+    "lng": 18.0026,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/solna-mall-of-scandinavia"
+  },
+  {
+    "id": "nacka-forum",
+    "name": "Tele2 Nacka Forum",
+    "slug": "nacka-forum",
+    "address": {
+      "street": "Forumvägen 14",
+      "postalCode": "131 53",
+      "city": "Nacka"
+    },
+    "lat": 59.3105,
+    "lng": 18.1635,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/nacka-forum"
+  },
+  {
+    "id": "skarholmen-centrum",
+    "name": "Tele2 Skärholmen Centrum",
+    "slug": "skarholmen-centrum",
+    "address": {
+      "street": "Skärholmstorget 1",
+      "postalCode": "127 48",
+      "city": "Stockholm"
+    },
+    "lat": 59.277,
+    "lng": 17.9075,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/skarholmen-centrum"
+  },
+  {
+    "id": "vallingby-centrum",
+    "name": "Tele2 Vällingby Centrum",
+    "slug": "vallingby-centrum",
+    "address": {
+      "street": "Vällingbyplan 1",
+      "postalCode": "162 65",
+      "city": "Stockholm"
+    },
+    "lat": 59.3631,
+    "lng": 17.8721,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/vallingby-centrum"
+  },
+  {
+    "id": "bromma-blocks",
+    "name": "Tele2 Bromma Blocks",
+    "slug": "bromma-blocks",
+    "address": {
+      "street": "Karlsbodavägen 17",
+      "postalCode": "168 67",
+      "city": "Stockholm"
+    },
+    "lat": 59.354,
+    "lng": 17.9405,
+    "hours": [
+      { "day": "Mån-Fre", "opens": "10:00", "closes": "19:00" },
+      { "day": "Lör", "opens": "10:00", "closes": "17:00" },
+      { "day": "Sön", "opens": "11:00", "closes": "16:00" }
+    ],
+    "url": "https://www.tele2.se/butiker/bromma-blocks"
+  }
+]
